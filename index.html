@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Portfolio</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+.navbar{
+    background: linear-gradient(45deg,#262827,#afafaf);
+}
+
+.nav-link{
+    color:white !important;
+    font-weight:500;
+    position:relative;
+}
+
+.nav-link::after{
+    content:"";
+    width:0%;
+    height:2px;
+    background:white;
+    position:absolute;
+    left:0;
+    bottom:0;
+    transition:0.4s;
+}
+
+.nav-link:hover::after{
+    width:100%;
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    background-image:url("https://static.vecteezy.com/system/resources/thumbnails/058/204/867/small/dark-blue-textured-wall-and-floor-background-photo.jpg");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:55px;
+    font-weight:bold;
+}
+
+/* MOBILE HERO */
+@media(max-width:768px){
+.hero h1{
+font-size:32px;
+}
+}
+
+/* ABOUT */
+
+.about{
+background:linear-gradient(to right,#2d2c2b,#9d9c9c);
+color:white;
+padding:80px 20px;
+}
+
+.about-box{
+background:rgba(255,255,255,0.2);
+padding:30px;
+border-radius:15px;
+transition:0.4s;
+}
+
+.about-box:hover{
+transform:translateY(-10px);
+box-shadow:0 15px 30px rgba(0,0,0,0.3);
+}
+
+/* SKILLS */
+
+.skills{
+padding:80px 20px;
+background-image:url("https://e0.pxfuel.com/wallpapers/475/184/desktop-wallpaper-portfolio-background-portfolio-background-portfolio-and-career-portfolio.jpg");
+background-size:cover;
+background-position:center;
+}
+
+.skill-card{
+background:white;
+border-radius:15px;
+padding:30px;
+text-align:center;
+font-weight:bold;
+transition:0.4s;
+cursor:pointer;
+}
+
+.skill-card:hover{
+transform:translateY(-15px) scale(1.05);
+box-shadow:0 15px 25px rgba(0,0,0,0.25);
+}
+
+/* SKILL HOVER BORDER */
+
+.skill-card::before{
+content:"";
+display:block;
+height:5px;
+width:0%;
+background:linear-gradient(90deg,#ff6a00,#ee0979);
+transition:0.4s;
+margin-bottom:15px;
+}
+
+.skill-card:hover::before{
+width:100%;
+}
+
+/* CONTACT */
+
+.contact{
+padding:80px 20px;
+color:white;
+background-image:url("https://static.vecteezy.com/system/resources/thumbnails/057/332/039/small/moody-blue-interior-with-light-streaming-through-a-window-illuminating-the-textured-wall-and-the-dark-wooden-floor-with-a-cool-calming-ambiance-free-photo.jpg");
+background-size:cover;
+background-position:center;
+}
+
+input,textarea{
+margin-bottom:15px;
+}
+
+/* FOOTER */
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* TYPING ANIMATION */
+
+.typing{
+overflow: hidden;
+white-space: nowrap;
+border-right: 3px solid white;
+width: 0;
+animation: typing 3s steps(25,end) forwards,
+           blink 0.7s infinite;
+}
+
+@keyframes typing{
+from { width: 0 }
+to { width: 20ch; }
+}
+
+@keyframes blink{
+50% { border-color: transparent; }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg fixed-top">
+<div class="container">
+
+<a class="navbar-brand text-white" href="#">Shehnaas A</a>
+
+<button class="navbar-toggler bg-light" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
+</div>
+
+</div>
+</nav>
+
+<!-- HERO -->
+
+<section id="home" class="hero">
+
+<div>
+
+<h1 class="typing">Hello, I am Shehnaas A</h1>
+
+<p class="lead">AI & DS Student | Future Developer</p>
+
+<button class="btn btn-light mt-3">View Portfolio</button>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about" class="about text-center">
+
+<div class="container">
+
+<h2 class="mb-4">About Me</h2>
+
+<div class="row justify-content-center">
+
+<div class="col-lg-6 col-md-8">
+
+<div class="about-box">
+
+<p>
+I am an AI & Data Science student passionate about web development,
+Python programming, and building modern responsive applications.
+Currently preparing for IT placements and improving development skills.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills" class="skills">
+
+<div class="container text-center">
+
+<h2 class="text-white mb-5">My Skills</h2>
+
+<div class="row g-4">
+
+<div class="col-lg-3 col-md-4 col-6"><div class="skill-card">🐍 Python</div></div>
+
+<div class="col-lg-3 col-md-4 col-6"><div class="skill-card">🗄 SQL</div></div>
+
+<div class="col-lg-3 col-md-4 col-6"><div class="skill-card">🌐 HTML</div></div>
+
+<div class="col-lg-3 col-md-4 col-6"><div class="skill-card">🎨 CSS</div></div>
+
+<div class="col-lg-3 col-md-4 col-6"><div class="skill-card">⚡ JavaScript</div></div>
+
+<div class="col-lg-3 col-md-4 col-6"><div class="skill-card">⚛ ReactJS</div></div>
+
+<div class="col-lg-3 col-md-4 col-6"><div class="skill-card">🔥 Bootstrap</div></div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact text-center">
+
+<div class="container">
+
+<h2>Contact Me</h2>
+
+<form class="col-lg-6 col-md-8 col-12 mx-auto">
+
+<input class="form-control" placeholder="Name">
+
+<input class="form-control" placeholder="Email">
+
+<textarea class="form-control" placeholder="Message"></textarea>
+
+<button class="btn btn-light">Send</button>
+
+</form>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+<p>© 2026 Shehnaas A | Portfolio</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
